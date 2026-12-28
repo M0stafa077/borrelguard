@@ -1,0 +1,4 @@
+io.borrelguard.spring.RedisScriptingAutoConfiguration
+io.borrelguard.spring.BorrelguardAutoConfiguration
+io.borrelguard.spring.BorrelLimitAutoConfiguration
+io.borrelguard.spring.LimitExceededAutoConfiguration
